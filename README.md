@@ -1,55 +1,22 @@
 # Данил | Python Backend Developer
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Данил"
-        self.role = "Python Backend Developer"
-
-        self.stack = [
-            "Python",
-            "FastAPI",
-            "Flask",
-            "Django",
-            "Django rest-framework",
-            "Aiogram",
-            "PostgreSQL",
-            "SQLite",
-            "SQLAlchemy",
-            "pytest",
-            "Docker",
-            "Docker Compose",
-            "Linux",
-            "Nginx",
-            "Git",
-            "Git Hub Actions"
-        ]
-
-        self.interests = [
-            "Backend Architecture",
-            "High Load Systems",
-            "Telegram Bots",
-            "Automation",
-            "Game Development"
-        ]
-```
-
----
-
 ## 🧠 Обо мне
 
 Backend-разработчик, ориентированный на создание надежных и масштабируемых приложений.
 
 ### Работаю с:
+- FastAPI
+- Flask
+- Django/DRF
 - REST API
-- асинхронным Python
+- asyncio
 - pytest
-- базами данных
+- PostgreSQL / SQLite
 - Docker-инфраструктурой
 - Linux
 - CI/CD
-- Telegram-ботами
-- backend-архитектурой
+- Aiogram / Pyrogram
+- Selenium / PlayWright / Scrapy
 ---
 
 ## ⚙️ Технологии
@@ -79,11 +46,11 @@ Backend-разработчик, ориентированный на создан
 
 ## 🚀 Проекты
 
-### 📌 [Foodgram](https://github.com/DanilZheltikov/foodgram)
+### 📌 [EventPaymentService](https://github.com/DanilZheltikov/event-payment-service)
 
-Социальная сеть для публикации рецептов с подписками, избранным и списком покупок.
+Сервис обработки платежей.
 
-**Стек:** `Django`, `DRF`, `PostgreSQL`, `Docker`, `Nginx`
+**Стек:** `FastAPI`, `SQLALchemy`, `PostgreSQL`, `Docker`, `RabbitMQ`
 
 ---
 
@@ -116,6 +83,7 @@ Backend-разработчик, ориентированный на создан
 ## 📫 Контакты
 
 - Email: [`danilzhyoltikov@yandex.ru`](mailto:danilzhyoltikov@yandex.ru)
+- Telegram: [`danilzhyoltikov`](https://t.me/danilzhyoltikov)
 
 ---
 
